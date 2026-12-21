@@ -1,0 +1,6 @@
+﻿dataset,rgb,ir
+KAIST,kaist-cvpr15/images/set06/V004/visible/I02471.jpg,kaist-cvpr15/images/set06/V004/lwir/I02471.jpg
+LLVIP,LLVIP/visible/train/040465.jpg,LLVIP/infrared/train/040465.jpg
+M3FD,M3FD_Detection/Vis/01023.png,M3FD_Detection/Ir/01023.png
+NII-CU,NII_CU_MAPD_dataset/4-channel/images/rgb/val/flight3_frame22471.jpg,NII_CU_MAPD_dataset/4-channel/images/thermal/val/flight3_frame22471.jpg
+SEANet,SEANet/images/train/rgb/23570470_l_l.jpg,SEANet/images/train/thermal/23570470_l.jpg

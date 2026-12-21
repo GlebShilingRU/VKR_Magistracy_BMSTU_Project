@@ -1,0 +1,6 @@
+﻿split,dataset,кадров,групп
+external,M3FD,192,1
+external,NII-CU,192,3
+external,SEANet,192,1
+test,KAIST,768,16
+test,LLVIP,192,7

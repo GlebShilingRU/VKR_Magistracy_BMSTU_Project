@@ -1,0 +1,3 @@
+﻿method,seed,epochs,total_s,max_GPU_MB
+U-Net Gray,42,20,4923.61,950
+U-Net RGB,42,20,4869.77,361

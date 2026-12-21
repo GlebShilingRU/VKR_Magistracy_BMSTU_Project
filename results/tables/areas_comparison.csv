@@ -1,0 +1,10 @@
+﻿method,"8 методов, %","9 методов, %"
+Gray,0.0,0.0
+Inversion,0.0,0.0
+U-Net Gray,0.0,0.0
+U-Net RGB,100.0,100.0
+Pix2pix,0.0,0.0
+Linear,0.0,0.0
+Random Forest,0.0,0.0
+XGBoost,0.0,0.0
+ThermalGen,,0.0

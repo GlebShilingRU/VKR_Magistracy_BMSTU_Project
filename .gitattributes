@@ -1,0 +1,3 @@
+*.py text eol=lf
+*.ipynb text eol=lf
+src/vendor/pix2pix/LICENSE text eol=lf

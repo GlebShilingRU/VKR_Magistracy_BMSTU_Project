@@ -1,0 +1,6 @@
+﻿split,dataset,кадров,групп,методов,запусков
+external,M3FD,4200,1,8,1
+external,NII-CU,3138,3,8,1
+external,SEANet,488,1,8,1
+test,KAIST,45140,16,8,1
+test,LLVIP,3463,7,8,1

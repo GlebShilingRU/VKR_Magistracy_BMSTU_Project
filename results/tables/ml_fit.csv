@@ -1,0 +1,4 @@
+﻿method,seed,pixels,fit_s,lookup_s,max_diff
+Linear,42,1571072,0.22,0.58,0.0
+Random Forest,42,1571072,2.79,5.34,1.4828632988184154e-08
+XGBoost,42,1571072,1.05,5.27,0.0

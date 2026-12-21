@@ -1,0 +1,17 @@
+/data/
+/models/
+/demo_run/
+/metadata/
+/results/metrics.csv
+/results/validation.csv
+/results/baseline_val.csv
+/results/figures/
+*.tmp
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+/new_rgb/
+/synthetic_ir/

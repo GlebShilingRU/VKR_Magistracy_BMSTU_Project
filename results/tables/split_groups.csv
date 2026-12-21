@@ -1,0 +1,6 @@
+﻿dataset,external,test,train,val
+KAIST,0,16,20,5
+LLVIP,0,7,16,3
+M3FD,1,0,0,0
+NII-CU,3,0,0,0
+SEANet,1,0,0,0

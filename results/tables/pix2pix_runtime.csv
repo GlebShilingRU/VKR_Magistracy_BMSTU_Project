@@ -1,0 +1,2 @@
+﻿method,seed,epochs,total_s,max_GPU_MB
+Pix2pix,42,20,5465.1900000000005,961

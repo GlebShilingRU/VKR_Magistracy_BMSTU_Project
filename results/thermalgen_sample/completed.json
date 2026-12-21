@@ -1,0 +1,26 @@
+{
+  "packages": {
+    "timm": "1.0.20",
+    "diffusers": "0.35.2",
+    "torchdiffeq": "0.2.5",
+    "huggingface_hub": "0.36.0",
+    "safetensors": "0.8.0"
+  },
+  "base": "8f7f0248a431ac16",
+  "code": "39e47aa20fe39dba2042a7380d40e3ec8798de64bada09a112926901c3efc80f",
+  "weights": "c5331aabf58e9f2864a1d3430dea7e96601750dcca8eb53f6b2a2f463a7a4ccc",
+  "repository": "xjh19972/ThermalGen-L-2-concat",
+  "revision": "16b4865f6ca330d247a6ed4ce01cbc4d45a1bcb2",
+  "style": 1000,
+  "cfg": 1.0,
+  "solver": "dopri5",
+  "seed": 42,
+  "batch": 4,
+  "torch": "2.7.1+cu118",
+  "device": "cuda",
+  "precision": "SiT fp16 autocast, VAE fp32",
+  "sample_sha256": "109ffec14c8d0b0a7bcaae720c4bf41611c8bbe3a86128b53da61ad50c25635e",
+  "csv_sha256": "49b3ea0ddba14484cb90737992538c79217543084493810433eb097012b59d95",
+  "pairs": 1536,
+  "cache": "af3589c4b102b640.sqlite"
+}

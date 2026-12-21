@@ -1,0 +1,20 @@
+{
+  "signature": "8f7f0248a431ac16",
+  "train": {
+    "KAIST": 39512,
+    "LLVIP": 9584
+  },
+  "full_pairs": 56429,
+  "matched_pairs": 1536,
+  "mu": 0.1803116322436689,
+  "controls": [
+    "Константа",
+    "Средний кадр"
+  ],
+  "device": "cuda",
+  "metrics": [
+    "SSIM",
+    "PSNR",
+    "MAE"
+  ]
+}
